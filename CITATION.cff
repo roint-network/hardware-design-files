@@ -1,0 +1,23 @@
+# How to cite this repository. GitHub shows it as "Cite this repository".
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "ROInt Node open hardware: breadboard wiring and parts list"
+type: software
+authors:
+  - given-names: "Janak Singh"
+    family-names: "Raikhola"
+    orcid: "https://orcid.org/0009-0000-7974-8107"
+    affiliation: "ROInt (Real-time Olfactory Intelligence Network)"
+  - name: "ROInt.network contributors"
+    website: "https://roint.network"
+abstract: "Open hardware for the ROInt Node, a low-cost electronic nose: an ESP32 or ESP32-S3 with MQ-135 / MQ-3 gas sensors. Wiring diagram, pin map, voltage divider, parts list, and safety notes for the reference breadboard build."
+repository-code: "https://github.com/roint-network/hardware-design-files"
+url: "https://roint.network/docs/hardware"
+license: MIT
+keywords:
+  - "electronic nose"
+  - "machine olfaction"
+  - "open hardware"
+  - "ESP32"
+  - "MQ-135"
+  - "gas sensor"
