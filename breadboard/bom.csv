@@ -1,0 +1,8 @@
+qty,part,notes
+1,ESP32 dev board,"Classic ESP32 (ESP32-D0WD, DevKit V1) or ESP32-S3 DevKitC-1"
+1-2,MQ-135 and/or MQ-3 analog sensor module,"Breakout module with an AO (analog out) pin; note the module revision"
+1 per sensor,12 kΩ resistor,"Series resistor, module AO to the ESP32 ADC pin"
+1 per sensor,20 kΩ resistor,"ADC pin to GND; with the 12 kΩ it scales 5 V to about 3.1 V"
+1,Regulated 5 V supply,"Sized for the heater current of every sensor module (check the datasheet)"
+1,USB data cable,"To flash the board from the browser and to power the ESP32"
+1,Breadboard and jumper wires,
